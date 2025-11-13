@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Seatwork 2</title>
+        <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css" />
+        <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+        </head>
+        <style>
+            body{
+                font-family: Arial, sans-serif;
+                background-color: #f6bfd3;
+                margin: 0;
+                padding: 20px;
+            }
+            .container1 {
+                text-align: center;
+                margin: 40px auto 0 auto;
+                max-width: 500px;
+                background: #f2cedd;
+                border-radius: 16px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+                padding: 36px 28px 24px 28px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+            table {
+                width: 100%;
+            }
+            td {
+                padding: 6px;
+            }
+        </style>
+
+    <div class="container1">       
+    <h1>Student Grade Calculator</h1>
+
+                    <tr>
+                        <td style="text-align: right;"><label for="first_name">First Name:</label></td>
+                        <td><input type="text" id="first_name" /></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right;"><label for="last_name">Last Name:</label></td>
+                        <td><input type="text" id="last_name" /></td>
+                    </tr> <!--student's info-->
+        <h3>Enter your Grades: </h3>
+                    <tr>
+                        <td style="text-align: right;"><label for="science">Science:</label></td>
+                        <td><input type="number" id="science" /></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right;"><label for="english">English:</label></td>
+                        <td><input type="number" id="english" /></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right;"><label for="math">Math:</label></td>
+                        <td><input type="number" id="math" /></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right;"><label for="ict">ICT:</label></td>
+                        <td><input type="number" id="ict" /></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right;"><label for="filipino">Filipino:</label></td>
+                        <td><input type="number" id="filipino" /></td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right;"><label for="pe">PE:</label></td>
+                        <td><input type="number" id="pe" /></td> <!--student's grade-->
+                    </tr>
+
+                    <button py-click="general_weighted_average">Calculate GWA</button>
+                    <div id="student_info"></div>
+                    <div id="summary"></div>
+                    <div id="output"></div>
+                </div> 
+
+                    <script type="py" src="main.py">
+                    </script>
